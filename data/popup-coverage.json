@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-11-07T02:04:57.860Z",
+  "updatedAt": "2026-11-26T03:42:47.162Z",
   "summary": {
-    "nationwideVenueTotal": 1018,
-    "verifiedPopupVenueCount": 53,
+    "nationwideVenueTotal": 1016,
+    "verifiedPopupVenueCount": 54,
     "officialFeedMonitoredCount": 74,
-    "collectorNeededCount": 944,
+    "collectorNeededCount": 942,
     "disclaimer": "시설 원장은 전국 탐색 범위이며, 화면에는 공식 출처에서 시작일과 종료일을 확인한 푸드팝업만 표시합니다."
   },
   "venues": [
@@ -951,7 +951,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 76
+      "popupCount": 89
     },
     {
       "venueId": "localdata:3940000:2000394000007500022",
@@ -960,7 +960,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 35
+      "popupCount": 44
     },
     {
       "venueId": "localdata:3980000:2010398007807500001",
@@ -1158,7 +1158,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 35
+      "popupCount": 44
     },
     {
       "venueId": "localdata:3930000:1999393000007500001",
@@ -1284,7 +1284,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 16
+      "popupCount": 20
     },
     {
       "venueId": "localdata:3940000:2016394029807500003",
@@ -1311,7 +1311,7 @@
       "kind": "복합쇼핑몰",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 7
+      "popupCount": 9
     },
     {
       "venueId": "localdata:4060000:2011406011007500001",
@@ -2304,15 +2304,6 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:3740000:2002374001107500001",
-      "name": "홈플러스(주) 동수원점",
-      "region": "경기도",
-      "kind": "대형마트",
-      "collector": "홈플러스",
-      "status": "adapter-needed",
-      "popupCount": 0
-    },
-    {
       "venueId": "localdata:5530000:2006553018707500001",
       "name": "홈플러스(주) 병점점",
       "region": "경기도",
@@ -2646,7 +2637,7 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:5340000:2014534001607500001",
+      "venueId": "localdata:5340000:2010534001607500001",
       "name": "(주)이마트 사천점",
       "region": "경상남도",
       "kind": "대형마트",
@@ -2655,7 +2646,7 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:5340000:2010534001607500001",
+      "venueId": "localdata:5340000:2014534001607500001",
       "name": "(주)이마트 사천점",
       "region": "경상남도",
       "kind": "대형마트",
@@ -2805,7 +2796,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 21
+      "popupCount": 24
     },
     {
       "venueId": "localdata:5670000:2012567035807500002",
@@ -2814,7 +2805,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 21
+      "popupCount": 24
     },
     {
       "venueId": "localdata:5370000:2015537016507500001",
@@ -3372,7 +3363,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 8
+      "popupCount": 12
     },
     {
       "venueId": "localdata:5020000:2006502013207500001",
@@ -3494,6 +3485,15 @@
     {
       "venueId": "localdata:5070000:2012507017807500001",
       "name": "홈플러스(주) 안동점",
+      "region": "경상북도",
+      "kind": "대형마트",
+      "collector": "홈플러스",
+      "status": "adapter-needed",
+      "popupCount": 0
+    },
+    {
+      "venueId": "localdata:5090000:2026509018007500002",
+      "name": "홈플러스(주) 영주점",
       "region": "경상북도",
       "kind": "대형마트",
       "collector": "홈플러스",
@@ -3705,7 +3705,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 20
+      "popupCount": 22
     },
     {
       "venueId": "localdata:3470000:2017347011707500001",
@@ -3714,7 +3714,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 26
+      "popupCount": 30
     },
     {
       "venueId": "localdata:3420000:2010342009007500001",
@@ -3731,8 +3731,8 @@
       "region": "대구광역시",
       "kind": "복합쇼핑몰",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
-      "status": "official-feed-monitored",
-      "popupCount": 0
+      "status": "verified-popup-found",
+      "popupCount": 2
     },
     {
       "venueId": "localdata:3470000:2002347001307500002",
@@ -4038,7 +4038,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 11
+      "popupCount": 15
     },
     {
       "venueId": "localdata:3640000:2009364010407500003",
@@ -4230,7 +4230,7 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:3670000:2020367014507500001",
+      "venueId": "localdata:3670000:2020367014507500003",
       "name": "현대프리미엄아울렛 대전점",
       "region": "대전광역시",
       "kind": "쇼핑센터",
@@ -4239,7 +4239,7 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:3670000:2020367014507500003",
+      "venueId": "localdata:3670000:2020367014507500001",
       "name": "현대프리미엄아울렛 대전점",
       "region": "대전광역시",
       "kind": "쇼핑센터",
@@ -4506,7 +4506,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 33
+      "popupCount": 39
     },
     {
       "venueId": "localdata:3300000:2012330007907500001",
@@ -4515,7 +4515,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 5
+      "popupCount": 7
     },
     {
       "venueId": "localdata:3330000:2008333008207500001",
@@ -5391,15 +5391,6 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:3020000:2022302015007500002",
-      "name": "나진전자월드상가",
-      "region": "서울특별시",
-      "kind": "전문점",
-      "collector": null,
-      "status": "collector-needed",
-      "popupCount": 0
-    },
-    {
       "venueId": "localdata:3040000:2024304019007500001",
       "name": "넥스트커넥트피에프브이 (주)이스트폴 판매시설",
       "region": "서울특별시",
@@ -5541,7 +5532,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 13
+      "popupCount": 15
     },
     {
       "venueId": "localdata:3100000:2005310009607500004",
@@ -5550,7 +5541,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 28
+      "popupCount": 35
     },
     {
       "venueId": "localdata:3080000:2006308009207500001",
@@ -5559,7 +5550,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 39
+      "popupCount": 40
     },
     {
       "venueId": "localdata:3010000:2012301010007500002",
@@ -5568,7 +5559,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 13
+      "popupCount": 16
     },
     {
       "venueId": "localdata:3230000:2014323019807500011",
@@ -5586,7 +5577,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 33
+      "popupCount": 35
     },
     {
       "venueId": "localdata:3230000:1998323013107500001",
@@ -5595,7 +5586,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 34
+      "popupCount": 40
     },
     {
       "venueId": "localdata:3050000:2010305010007500001",
@@ -5982,7 +5973,7 @@
       "kind": "백화점",
       "collector": "신세계백화점",
       "status": "verified-popup-found",
-      "popupCount": 72
+      "popupCount": 80
     },
     {
       "venueId": "localdata:3210000:2005321007607500007",
@@ -6351,7 +6342,7 @@
       "kind": "쇼핑센터",
       "collector": "타임스퀘어 공식 사이트맵",
       "status": "verified-popup-found",
-      "popupCount": 53
+      "popupCount": 59
     },
     {
       "venueId": "localdata:3200000:2009320013107500001",
@@ -6819,7 +6810,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 24
+      "popupCount": 27
     },
     {
       "venueId": "localdata:3720000:2006372003907500001",
@@ -7425,15 +7416,6 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:3520000:2014352010507500001",
-      "name": "홈플러스 인천송도점",
-      "region": "인천광역시",
-      "kind": "대형마트",
-      "collector": "홈플러스",
-      "status": "adapter-needed",
-      "popupCount": 0
-    },
-    {
       "venueId": "localdata:3530000:2009353007007500001",
       "name": "홈플러스(주) 간석점",
       "region": "인천광역시",
@@ -7638,7 +7620,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 40
+      "popupCount": 51
     },
     {
       "venueId": "localdata:5880000:2016495010907500001",
@@ -8196,7 +8178,7 @@
       "kind": "백화점",
       "collector": "롯데백화점·롯데아울렛·롯데몰",
       "status": "verified-popup-found",
-      "popupCount": 23
+      "popupCount": 28
     },
     {
       "venueId": "localdata:4681000:2001468002007500001",
@@ -8316,8 +8298,8 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:4711000:2024471101507500001",
-      "name": "홈플러스(주) 김제점",
+      "venueId": "localdata:4641000:2011464036307500003",
+      "name": "홈플러스 주식회사 전주효자점",
       "region": "전북특별자치도",
       "kind": "대형마트",
       "collector": "홈플러스",
@@ -8325,8 +8307,8 @@
       "popupCount": 0
     },
     {
-      "venueId": "localdata:4641000:2011464036307500003",
-      "name": "홈플러스(주) 전주효자점",
+      "venueId": "localdata:4711000:2024471101507500001",
+      "name": "홈플러스(주) 김제점",
       "region": "전북특별자치도",
       "kind": "대형마트",
       "collector": "홈플러스",
